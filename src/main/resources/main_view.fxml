@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="fi.metropolia.notebook.controller.MainViewController"
+      spacing="10" alignment="TOP_CENTER" prefWidth="400" prefHeight="500">
+
+    <TextField fx:id="titleField" promptText="Enter note title"/>
+    <TextArea fx:id="contentArea" promptText="Enter note content" prefRowCount="5"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Add" onAction="#handleAddNote"/>
+        <Button text="Update" onAction="#handleUpdateNote"/>
+        <Button text="Delete" onAction="#handleDeleteNote"/>
+    </HBox>
+
+    <ListView fx:id="notesList" prefHeight="250"/>
+</VBox>
